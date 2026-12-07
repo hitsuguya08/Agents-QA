@@ -228,15 +228,27 @@
     function updateWeeklyMetric(field, v) { db.agents[selectedIndex].weekly_data[currentWeek][field] = parseFloat(v) || 0; saveToLocal(); }
 
     function clearWeeklyData() {
-      if (selectedIndex === -1) return;
-      if (confirm(`Reset all data for this week?`)) {
+      if (selectedIndex === -1 || !db.agents[selectedIndex]) {
+        alert("⚠️ Pagpili usa og Agent sa sidebar sa dili pa mo-reset.");
+        return;
+      }
+      if (confirm(`Reset all data for ${currentWeek.toUpperCase()} (${db.agents[selectedIndex].name})?`)) {
+        if (!db.agents[selectedIndex].weekly_data) {
+          db.agents[selectedIndex].weekly_data = {};
+        }
         db.agents[selectedIndex].weekly_data[currentWeek] = { score: 0, qa: [], audits: [] };
-        saveToLocal(); switchTab(currentWeek);
+        saveToLocal();
+        switchTab(currentWeek);
+        alert(`✅ Na-reset na ang ${currentWeek.toUpperCase()}!`);
       }
     }
 
     function clearAllWeeksData() {
-      if (confirm("⚠️ SIGURADO KA? Ma-reset ang TANAN Week 1 hangtod Week 4 (Scores, QA Feedback, ug Dispo Audits) para sa TANAN AGENTS!")) {
+      if (!db.agents || db.agents.length === 0) {
+        alert("⚠️ Walay agents nga ma-reset.");
+        return;
+      }
+      if (confirm("⚠️ SIGURADO KA? Ma-reset ang Week 1 hangtod Week 4 (bisan unsa nga week ang naay sulod) para sa TANAN AGENTS!")) {
         db.agents.forEach(agent => {
           agent.weekly_data = {
             week1: { score: 0, qa: [], audits: [] },
@@ -246,10 +258,10 @@
           };
         });
         saveToLocal();
-        if (selectedIndex !== -1) {
+        if (selectedIndex !== -1 && db.agents[selectedIndex]) {
           switchTab(currentWeek);
         }
-        alert("✅ Na-reset na ang Week 1 - Week 4 sa tanan agents! Ayaw kalimti pag-click sa GENERATE JSON para ma-update ang data.json.");
+        alert("✅ Na-reset na ang Week 1 - Week 4 sa tanan agents! Ayaw kalimti pag-click sa GENERATE JSON.");
       }
     }
 
