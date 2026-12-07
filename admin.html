@@ -159,7 +159,7 @@
         }).catch(() => { renderSidebar(); });
       }
     });
-    function saveToLocal() { localStorage.setItem('qa_dashboard_v5_data', JSON.stringify(db)); }
+        function saveToLocal() { localStorage.setItem('qa_dashboard_v5_data', JSON.stringify(db)); }
     function applyThemeInputs() {
       document.getElementById('themePrimary').value = db.theme.primary;
       document.getElementById('themeBg').value = db.theme.bg;
@@ -194,7 +194,7 @@
       switchTab(currentWeek); renderSidebar();
     }
 
-        function switchTab(week) {
+    function switchTab(week) {
       currentWeek = week;
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       const activeBtn = document.getElementById('btn-' + week);
@@ -214,6 +214,64 @@
       renderList('audits', data.audits || []);
     }
 
+    function renderList(type, data) {
+      const container = document.getElementById(type === 'qa' ? 'qaContainer' : 'auditContainer');
+      if (!container) return;
+      container.innerHTML = data.map((item, i) => {
+        const text = typeof item === 'object' ? (item.text || "") : item;
+        const link = typeof item === 'object' ? (item.link || "") : "";
+        return `<div style="background:white; padding:15px; border-radius:10px; margin-bottom:10px; border:1px solid #e2e8f0; display:flex; flex-direction:column; gap:8px;">
+          <div style="font-weight:800; color:var(--primary); font-size:0.9rem;"># ${i+1}</div>
+          <div style="display:flex; gap:10px; align-items:flex-start;">
+            <textarea oninput="updateItem('${type}', ${i}, 'text', this.value)" style="flex:1; min-height:60px;">${text}</textarea>
+            <button onclick="removeItem('${type}', ${i})" style="color:red; border:none; background:none; cursor:pointer; font-weight:bold; font-size:1.1rem; padding:5px;">✕</button>
+          </div>
+          ${type==='qa'?`<input type="text" placeholder="Recording Link" value="${link}" oninput="updateItem('${type}', ${i}, 'link', this.value)" style="font-size:0.75rem;">`:''}
+        </div>`;
+      }).join('');
+    }
+
+    function updateItem(type, index, field, val) {
+      if(!db.agents[selectedIndex]?.weekly_data?.[currentWeek]?.[type]?.[index]) return;
+      db.agents[selectedIndex].weekly_data[currentWeek][type][index][field] = val; 
+      saveToLocal();
+    }
+
+    function addRow(type) {
+      if (selectedIndex === -1 || !db.agents[selectedIndex]) {
+        alert("⚠️ Pagpili usa og Agent sa sidebar.");
+        return;
+      }
+      if (!db.agents[selectedIndex].weekly_data) {
+        db.agents[selectedIndex].weekly_data = {};
+      }
+      if (!db.agents[selectedIndex].weekly_data[currentWeek]) {
+        db.agents[selectedIndex].weekly_data[currentWeek] = { score: 0, qa: [], audits: [] };
+      }
+      if (!Array.isArray(db.agents[selectedIndex].weekly_data[currentWeek][type])) {
+        db.agents[selectedIndex].weekly_data[currentWeek][type] = [];
+      }
+      db.agents[selectedIndex].weekly_data[currentWeek][type].push({ text: "", link: "" });
+      saveToLocal();
+      switchTab(currentWeek);
+    }
+
+    function removeItem(type, index) {
+      if (selectedIndex === -1 || !db.agents[selectedIndex]) return;
+      const list = db.agents[selectedIndex]?.weekly_data?.[currentWeek]?.[type];
+      if (Array.isArray(list)) {
+        list.splice(index, 1);
+        saveToLocal();
+        switchTab(currentWeek);
+      }
+    }
+
+    function updateWeeklyMetric(field, v) { 
+      if (selectedIndex === -1 || !db.agents[selectedIndex]) return;
+      db.agents[selectedIndex].weekly_data[currentWeek][field] = parseFloat(v) || 0; 
+      saveToLocal(); 
+    }
+
     function clearWeeklyData() {
       if (selectedIndex === -1 || !db.agents[selectedIndex]) {
         alert("⚠️ Pagpili usa og Agent sa sidebar sa dili pa mo-reset.");
@@ -221,7 +279,6 @@
       }
       const agentName = db.agents[selectedIndex].name;
       const weekLabel = currentWeek.toUpperCase();
-      
       if (confirm(`Reset all data for ${weekLabel} (${agentName})?`)) {
         if (!db.agents[selectedIndex].weekly_data) {
           db.agents[selectedIndex].weekly_data = {};
@@ -250,7 +307,6 @@
         if (selectedIndex !== -1 && db.agents[selectedIndex]) {
           switchTab(currentWeek);
         }
-        alert("✅ Na-reset na ang Week 1 - Week 4 sa tanan agents! Ayaw kalimti pag-click sa GENERATE JSON.");
       }
     }
 
