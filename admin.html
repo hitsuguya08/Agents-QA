@@ -49,12 +49,12 @@
         <button onclick="showExport()" class="btn-save" style="background:var(--primary); color:var(--navy);">🚀 GENERATE JSON</button>
     </div>
   </div>
-
   <div class="editor-main">
     <div class="editor-header">
       <h2 id="editingTitle" style="color:var(--navy);">Theme & Data Editor</h2>
       <div style="display:flex; gap:10px; align-items:center;">
           <button onclick="clearWeeklyData()" style="background:#fee2e2; color:#ef4444; border:1px solid #fecaca; padding:8px 15px; border-radius:10px; font-weight:800; cursor:pointer; font-size:0.75rem;">🧹 Reset Week</button>
+          <button onclick="clearAllWeeksData()" style="background:#ef4444; color:#ffffff; border:1px solid #dc2626; padding:8px 15px; border-radius:10px; font-weight:800; cursor:pointer; font-size:0.75rem;">⚠️ Reset All (W1-W4)</button>
           <a href="index.html" style="text-decoration:none; color:var(--navy); font-weight:800; font-size:0.8rem; border:2px solid var(--navy); padding:8px 15px; border-radius:10px;">View Dashboard</a>
       </div>
     </div>
@@ -144,6 +144,7 @@
       <textarea id="jsonOutput" class="json-area" readonly onclick="this.select()"></textarea>
       <div style="display:flex; gap:10px; margin-top:25px;"><button class="btn-save" style="flex:1;" onclick="copyJSON()">Copy Code</button><button class="btn-save" style="background:#334155; color:white;" onclick="closeModal()">Close</button></div>
   </div></div>
+
   <script>
     let db = { theme: { primary: "#f59e0b", bg: "#fef3c7", card: "#0f172a" }, agents: [] };
     let selectedIndex = -1; let currentWeek = 'week1';
@@ -158,7 +159,6 @@
         }).catch(() => { renderSidebar(); });
       }
     });
-
     function saveToLocal() { localStorage.setItem('qa_dashboard_v5_data', JSON.stringify(db)); }
     function applyThemeInputs() {
       document.getElementById('themePrimary').value = db.theme.primary;
@@ -232,6 +232,24 @@
       if (confirm(`Reset all data for this week?`)) {
         db.agents[selectedIndex].weekly_data[currentWeek] = { score: 0, qa: [], audits: [] };
         saveToLocal(); switchTab(currentWeek);
+      }
+    }
+
+    function clearAllWeeksData() {
+      if (confirm("⚠️ SIGURADO KA? Ma-reset ang TANAN Week 1 hangtod Week 4 (Scores, QA Feedback, ug Dispo Audits) para sa TANAN AGENTS!")) {
+        db.agents.forEach(agent => {
+          agent.weekly_data = {
+            week1: { score: 0, qa: [], audits: [] },
+            week2: { score: 0, qa: [], audits: [] },
+            week3: { score: 0, qa: [], audits: [] },
+            week4: { score: 0, qa: [], audits: [] }
+          };
+        });
+        saveToLocal();
+        if (selectedIndex !== -1) {
+          switchTab(currentWeek);
+        }
+        alert("✅ Na-reset na ang Week 1 - Week 4 sa tanan agents! Ayaw kalimti pag-click sa GENERATE JSON para ma-update ang data.json.");
       }
     }
 
