@@ -194,52 +194,41 @@
       switchTab(currentWeek); renderSidebar();
     }
 
-    function switchTab(week) {
+        function switchTab(week) {
       currentWeek = week;
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById('btn-' + week).classList.add('active');
-      const data = db.agents[selectedIndex].weekly_data[week] || { score:0, qa:[], audits:[] };
+      const activeBtn = document.getElementById('btn-' + week);
+      if (activeBtn) activeBtn.classList.add('active');
+
+      if (selectedIndex === -1 || !db.agents[selectedIndex]) return;
+      if (!db.agents[selectedIndex].weekly_data) {
+        db.agents[selectedIndex].weekly_data = {};
+      }
+      if (!db.agents[selectedIndex].weekly_data[week]) {
+        db.agents[selectedIndex].weekly_data[week] = { score: 0, qa: [], audits: [] };
+      }
+
+      const data = db.agents[selectedIndex].weekly_data[week];
       document.getElementById('weeklyScoreInput').value = data.score || 0;
-      renderList('qa', data.qa || []); renderList('audits', data.audits || []);
+      renderList('qa', data.qa || []);
+      renderList('audits', data.audits || []);
     }
-
-    function renderList(type, data) {
-      const container = document.getElementById(type === 'qa' ? 'qaContainer' : 'auditContainer');
-      container.innerHTML = data.map((item, i) => {
-        const text = typeof item === 'object' ? item.text : item;
-        const link = typeof item === 'object' ? item.link : "";
-        return `<div style="background:white; padding:15px; border-radius:10px; margin-bottom:10px; border:1px solid #e2e8f0; display:flex; flex-direction:column; gap:8px;">
-          <div style="font-weight:800; color:var(--primary); font-size:0.9rem;"># ${i+1}</div>
-          <div style="display:flex; gap:10px; align-items:flex-start;">
-            <textarea oninput="updateItem('${type}', ${i}, 'text', this.value)" style="flex:1; min-height:60px;">${text}</textarea>
-            <button onclick="removeItem('${type}', ${i})" style="color:red; border:none; background:none; cursor:pointer; font-weight:bold; font-size:1.1rem; padding:5px;">✕</button>
-          </div>
-          ${type==='qa'?`<input type="text" placeholder="Recording Link" value="${link}" oninput="updateItem('${type}', ${i}, 'link', this.value)" style="font-size:0.75rem;">`:''}
-        </div>`;
-      }).join('');
-    }
-
-    function updateItem(type, index, field, val) {
-      if(!db.agents[selectedIndex].weekly_data[currentWeek][type][index]) return;
-      db.agents[selectedIndex].weekly_data[currentWeek][type][index][field] = val; saveToLocal();
-    }
-    function addRow(type) { db.agents[selectedIndex].weekly_data[currentWeek][type].push({ text: "", link: "" }); switchTab(currentWeek); saveToLocal(); }
-    function removeItem(type, index) { db.agents[selectedIndex].weekly_data[currentWeek][type].splice(index, 1); switchTab(currentWeek); saveToLocal(); }
-    function updateWeeklyMetric(field, v) { db.agents[selectedIndex].weekly_data[currentWeek][field] = parseFloat(v) || 0; saveToLocal(); }
 
     function clearWeeklyData() {
       if (selectedIndex === -1 || !db.agents[selectedIndex]) {
         alert("⚠️ Pagpili usa og Agent sa sidebar sa dili pa mo-reset.");
         return;
       }
-      if (confirm(`Reset all data for ${currentWeek.toUpperCase()} (${db.agents[selectedIndex].name})?`)) {
+      const agentName = db.agents[selectedIndex].name;
+      const weekLabel = currentWeek.toUpperCase();
+      
+      if (confirm(`Reset all data for ${weekLabel} (${agentName})?`)) {
         if (!db.agents[selectedIndex].weekly_data) {
           db.agents[selectedIndex].weekly_data = {};
         }
         db.agents[selectedIndex].weekly_data[currentWeek] = { score: 0, qa: [], audits: [] };
         saveToLocal();
         switchTab(currentWeek);
-        alert(`✅ Na-reset na ang ${currentWeek.toUpperCase()}!`);
       }
     }
 
