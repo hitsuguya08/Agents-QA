@@ -96,7 +96,12 @@
         },
         "week3": {
           "score": 0,
-          "qa": [],
+          "qa": [
+            {
+              "text": "test",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week4": {
