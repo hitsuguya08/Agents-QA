@@ -95,17 +95,8 @@
           "audits": []
         },
         "week3": {
-          "score": 99,
-          "qa": [
-            {
-              "text": "test",
-              "link": ""
-            },
-            {
-              "text": "test",
-              "link": ""
-            }
-          ],
+          "score": 91,
+          "qa": [],
           "audits": []
         },
         "week4": {
