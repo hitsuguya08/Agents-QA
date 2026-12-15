@@ -65,8 +65,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 84.68,
+          "qa": [
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "Introduction @0:13 - Slight delay. FL \nSurvey-Main Reason @1:07 - Cx said \"I don't know, I didn't know I was replacing it\" agent had a slight delay in pressing 3 (Unsure 1) instead of # (How Get #); @1:25 - Cx said \"I'm not sure 'cause you called me, I didn't call you, I wasn't thinking about it\" agent had some delay in ending the call instead of 4 (Negative Response). FL ",
+              "link": ""
+            },
+            {
+              "text": "Survey-FL Size @3:10 - Slight delay. FL\nTCPA/Transfer @4:05 - Cx interrupted \"They do need to call me on my cellphone. They need to use my cellphone. This is my home phone number. I normally don't even answer it.\" Agent had some delay in pressing 0 (TCPA) instead of % (Other call back #); @4:36 - Cx said \"We need to use a different number\" 5-sec pause, cx continued \"and that'd be 352-214-2446, that's my cellphone number\" agent had some delay in pressing D (Defer) instead of % (Other call back #). FL",
+              "link": ""
+            },
+            {
+              "text": " Pitch @0:52 - Slight delay. FL ",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "Survey-Home Ownership @3:58 - Slight delay; FL Size @4:16 - Slight delay. FL",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -122,8 +147,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 71.25,
+          "qa": [
+            {
+              "text": "Survey-Credit Score @2:53 - Unnecessary stopping; @3:48 - Bumping key. BR\nTCPA @5:05 - Slight delay. BR",
+              "link": ""
+            },
+            {
+              "text": "Pitch @0:46 - Slight delay. BR\nSurvey-Own Home @1:32, 1:46 - Slight delays. BR",
+              "link": ""
+            },
+            {
+              "text": "Survey-Own Home @1:32, 1:46 - Slight delays. BR ",
+              "link": ""
+            },
+            {
+              "text": "Survey-Main Reason @1:28 - Slight delay;  Asked the cx 3x; @1:36 - Cx said \"I like to take a bath\" dead air 3secs, cx continued \"in my dad's house, back to house\" 2-sec pause, cx continued \"I want to take a bath. I want \" 2-sec pause, cx continued \"I want to take a bath\" agent ended the call instead of 1 (Own Home) --Call avoidance. BR",
+              "link": "https://www.dropbox.com/scl/fi/4aiulun3u36286tznjv8p/1.mp3?rlkey=lwkq6hy1kfudk7osmtn0sb8ck&st=rhbcyo7d&dl=1"
+            },
+            {
+              "text": "Pitch @0:55 - Slight delay. BR \nSurvey-Walk inTub @2:07 - Slight delay; Home Type @2:27 -Slight delay; NOTE: Asked the cx to repeat twice-cx's response was clear; @2:37 - Cx said \"The latter. L A T T E R\" agent had major delay in pressing 33 (QO - Home Type) instead of 1 (Qualified-Home Type); @2:50 - Slight delay. BR (FOR DISPUTE)",
+              "link": "https://www.dropbox.com/scl/fi/gyt4876woove14sbs6e56/2.mp3?rlkey=x393yrbb2m802r1cmcpec2bpe&st=wg6yhahc&dl=1"
+            },
+            {
+              "text": "Introduction @0:12 - Slight delay. BR\nTCPA @3:36 - Slight delay. BR",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -184,8 +234,17 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 96.34,
+          "qa": [
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "Pitch @ 01:03 - bumping key and slight delay - BR\nMain Reason @ 01:21 cx said \"Ahh, really needs it.\" Agent pressed 41 (Imm No) instead of proceed - 1 (Own Home) - BR",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -241,8 +300,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 73,
+          "qa": [
+            {
+              "text": "Greeting @0:01 - Some delay. FL\nSurvey-FL Type @1:28 - Slight delay. FL\nTCPA @2:31 - Cx asked \"Um, where is this company located from?\" agent pressed @ (Location) instead of D (Defer); @2:38 - Cx said \"Oh, no, I mean the comp, Premier Home, they're, they're from Utah?\" agent had some delay, bumped a key, then pressed ) (Company) instead of D (Defer). FL ",
+              "link": ""
+            },
+            {
+              "text": "Introduction @0:33 - Slight delay. FL \nSurvey-Main Reason @1:48 - Some delay; Own Home @2:25 - Slight delay; FL Type @2:42 - Slight delay; FL Size @2:53 - Slight delay. FL\nTCPA @3:51 - Slight delay; @4:00 - Some delay. FL ",
+              "link": ""
+            },
+            {
+              "text": "Introduction @0:15 - Slight delay. FL\nSurvey-Main Reason @1:08 - Slight delay; FL Type @1:43 - Slight delay; FL Size @2:03 - Slight delay. FL \nTCPA @3:40 - Slight delay. FL \nNOTE: Static in Branding part. FL",
+              "link": ""
+            },
+            {
+              "text": "Greeting @0:05 - Slight delay. FL",
+              "link": ""
+            },
+            {
+              "text": "Introduction @0:11 - Slight delay; Pitch @0:49 - Slight delay. FL\nSurvey-Own Home @1:22 - Slight delay. FL \nTCPA @2:48 - Slight delay. FL",
+              "link": ""
+            },
+            {
+              "text": "Survey-FL Size @1:39 - Slight delay. FL",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -298,8 +382,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 77.68,
+          "qa": [
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "SURVEY - MAIN REASON - @1:44 Some delay in applying the silent rule - BR",
+              "link": ""
+            },
+            {
+              "text": " INTRODUCTION - @00:15 Bumping key - BR\nSURVEY - WALK IN TUB - @1:51 Bumping key - BR\n",
+              "link": ""
+            },
+            {
+              "text": "TCPA - @2:43 Cust said \"Yeah, ok. Yeah, yeah, sounds good.\" - BR\nTagging a SALE call into a NON-SALE call - BR",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "SURVEY - MAIN REASON - @2:03 Slight delay - BR",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -355,8 +464,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 87.34,
+          "qa": [
+            {
+              "text": "SURVEY - WALK IN TUB - @1:29 Slight delay - BR\nTCPA - @2:48 Some delay in applying the silent rule  ;  @3:29 Cust said \"Oh, so, you can't give me a ballpark price?\",  agent pressed 2nd rnd of  ^(Deferment)  +  32(Quick Repeat)  instead 2nd rnd of  $(How much)  +  32(Quick Repeat) - BR",
+              "link": ""
+            },
+            {
+              "text": "PITCH - @00:51 Slight delay - BR",
+              "link": ""
+            },
+            {
+              "text": "PITCH - @1:23 After 41 script, cust said \"No, I don’t need a bathroom remodel.\",  agent pressed  43(Final no)  instead of   42(Imm no) - BR_",
+              "link": ""
+            },
+            {
+              "text": "HAND OFF - @5:56 Agent failed to HU the transfer call - BR_",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "SURVEY - OWN HOME - @1:43 Slight delay - BR",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -412,8 +546,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 93,
+          "qa": [
+            {
+              "text": "Own Home @ 01:51 - major delay - WI (FOR DISPUTE)",
+              "link": ""
+            },
+            {
+              "text": "Intro @ 00:13 - slight delay - WI\nTCPA @ 02:29; @ 02:40 - slight delays - WI ",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "Main Reason @ 01:01 - slight delay - WI ",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -469,8 +628,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 87.77,
+          "qa": [
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "PITCH - @00:53 Slight delay  ;  @1:21 Cust said \"I said, that's my field of expertise. It's what I'm doing remodeling. So, I didn't require any remodeling.\",  agent slight delay in pressing 2nd rnd of  >(How get #)  instead of   88(End call)  ;  @2:27 Cust said \"I do remodeling.\",  agent pressed  88(End call) --(note) - BR\nAgent disposed the call as  NI3  instead of  NQ - BR",
+              "link": ""
+            },
+            {
+              "text": "SURVEY - MAIN REASON - @1:09 Slight delay - BR",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "PITCH - @1:40 Cust said \"No, not at this point.\",  agent slight delay in pressing  64(Don't need now)  instead of   43(Final no) --(3rd objection) (1st @00:24, 2nd @1:02) - BR",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -526,8 +710,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 99.36,
+          "qa": [
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "Pitch @ 00:52 - slight delay - BR",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "Credit @ 02:08 - slight delay - BR ",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -583,8 +792,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 94.4,
+          "qa": [
+            {
+              "text": "SURVEY - WALK IN TUB - @1:35 Cust said \"Not at this time. I'm gonna tell you right off unless you're doing it for free it's not gonna work because we live on Social Security and a small retirement check, so there is no leftovers for any modifications to this house.\",  agent pressed  2(No-walkin/Already Have)  instead of  $(How mucH)  +  2(No-walkin/Already Have) - BR",
+              "link": ""
+            },
+            {
+              "text": "SURVEY - MAIN REASON - @1:36 Some delay in applying the silent rule - BR",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "TCPA - @3:25 Cust said \"Go ahead.\",  agent pressed  24(Is that a yes)  instead of  1(Yes)  ;  PRE-TRANSFER - @3:52 Slight delay - BR",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "PITCH - @00:43 Slight delay in applying the silent rule - BR\nSURVEY - MAIN REASON - @1:33 After 41 script, ust said \"No.\",  agent bumped a key then pressed  43(Final no)  instead of  42(Imm no) - BR",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -640,8 +874,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 89.5,
+          "qa": [
+            {
+              "text": "SURVEY - MAIN REASON - @1:35 Some delay in applying the silent rule - BR",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "SURVEY - OWN HOME - @2:06-2:10 Talking over - WI",
+              "link": "https://www.dropbox.com/scl/fi/sswl2fklvarogntlxiawq/3.mp3?rlkey=d624nrvsq71knjlmh73y1zf40&st=qjpcmyip&dl=0"
+            },
+            {
+              "text": "PITCH - @1:21 Cust said \"To be honest, no, it's not really my home. I actually don't live there anymore.\",  agent pressed  41(Imm no)  instead of  88(End call) - WI",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -697,8 +956,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 87.34,
+          "qa": [
+            {
+              "text": "INTRODUCTION - @00:14 Slight delay - BR\nSURVEY - MAIN REASON - @1:28 Cust said \"I'm not looking to renovate im sorry.\",  agent pressed  >(How get #)  instead of  41(Imm no)",
+              "link": ""
+            },
+            {
+              "text": "WALK IN TUB - @1:46 Failed to apply the silent rule - BR",
+              "link": ""
+            },
+            {
+              "text": "TCPA - @3:27 Slight delay  ;  @3:39 Slight delay in applying the silent rule - WI",
+              "link": ""
+            },
+            {
+              "text": "PITCH - @00:55 Slight delay - WI",
+              "link": ""
+            },
+            {
+              "text": "PITCH - @00:43 Cust said \"That's fine.\",  agent pressed  41(Imm no)  instead of  1(Yes) - WI\nSURVEY - OWN HOME - @1:53 Cust interrupted & said \"My windows aren't all that bad right now, but I do need new windows in certain parts of my home. I do know that, yeah.\",  agent pressed  42(Imm no)  instead of  I(I understand)  +  31(LR - Home) - WI",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -754,8 +1038,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 87,
+          "qa": [
+            {
+              "text": "Intro @ 00:14 - slight delay - BR",
+              "link": ""
+            },
+            {
+              "text": "Walk in tub @ 01:46 - slight delay; Credit @ 02:53 - slight delay - BR",
+              "link": ""
+            },
+            {
+              "text": "Intro @ 00:13 - slight delay - BR\nClient Branding @ 02:14 - not seamless - BR",
+              "link": ""
+            },
+            {
+              "text": "Greetings @ 00:04 - slight delay; Intro @ 00:15 - slight delay - BR\nPre-transfer @ 03:32; @ 03:56 - some delays; @ 03:41 - slight delay in applying silent rule - BR",
+              "link": ""
+            },
+            {
+              "text": "Pitch @ 00:58 - slight delay; @ 01:14 - some delay - BR\nMain Reason @ 02:19 - slight delay in applying silent rule - BR ",
+              "link": ""
+            },
+            {
+              "text": "Intro @ 00:09 - slight delay in applying silent rule; @ 00:26 - slight delay; Pitch @ 01:07; @ 01:21 - slight delays - BR",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -811,8 +1120,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 78.84,
+          "qa": [
+            {
+              "text": " PITCH - @00:57 Slight delay - BR\nNEXT STEP - @2:40 Some delay - BR",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": " TCPA - @3:47 Cust said \"Yeah, I just really don't need no any no more calls coming in.\",  agent pressed  58(Hesitant)  instead of  End the call - BR",
+              "link": ""
+            },
+            {
+              "text": "INTRODUCTION - @00:18 Slight delay  ;  PITCH - @1:19 Some delay in applying the silent rule - BR",
+              "link": ""
+            },
+            {
+              "text": "INTRODUCTION - @00:18 Slight delay  ;  PITCH - @1:19 Some delay in applying the silent rule - BR\nTRANSFER - @4:11 Slight talking over  ;  @4:20-4:23 Talking over - BR",
+              "link": "https://www.dropbox.com/scl/fi/dgo5mvjlyv1dfsjix10jd/4.mp3?rlkey=viu4z9mm59fhym1lkkdrmvfwo&st=8bdb39ya&dl=1"
+            },
+            {
+              "text": "INTRODUCTION - @00:17 Cust said \"I'm good, and you?\",  agent pressed  1(Good)  instead of  2(How are you?)  ;  PITCH - @1:09 Slight delay in applying the silent rule - BR",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -868,8 +1202,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 98,
+          "qa": [
+            {
+              "text": "Intro @ 00:15 - slight delay - BR Jaintel ",
+              "link": ""
+            },
+            {
+              "text": "TCPA @ 03:54 - slight delay - BR Jaintel",
+              "link": ""
+            },
+            {
+              "text": "Intro @ 00:56 - slight delay in applying silent rule; Pitch @ 01:40 - slight delay in applying silent rule; @ 01:52 - slight delay - BR Jaintel\nMain Reason @ 02:30 - slight delay in applying silent rule - BR Jaintel ",
+              "link": ""
+            },
+            {
+              "text": "Pitch @ 00:51 - slight delay - BR Jaintel ",
+              "link": ""
+            },
+            {
+              "text": "Pitch @ 00:49 - slight delay - BR Jaintel\nMain Reason @ 02:30 - slight delay; Walk in tub @ 03:04 - slight delay; Credit @ 03:30 - slight delay - BR Jaintel",
+              "link": ""
+            },
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -925,8 +1284,21 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 85.59,
+          "qa": [
+            {
+              "text": "GOOD CALL",
+              "link": ""
+            },
+            {
+              "text": "PITCH - @00:52 Slight delay - BR\nSURVEY - WALK IN TUB - @2:28 Cust said \"No, because my fiance could do that. He's a construction worker.\",  agent ended the call instead of  2(No) --(call avoidance) - BR\n",
+              "link": ""
+            },
+            {
+              "text": "PITCH - @1:39 Slight delay - BR",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
@@ -982,8 +1354,33 @@
           "audits": []
         },
         "week2": {
-          "score": 0,
-          "qa": [],
+          "score": 72.5,
+          "qa": [
+            {
+              "text": "INTRODUCTION - @00:26 After B(Busy), cust said \"Ok.\",  agent pressed  1(Good)  instead of  7(What'sabout) - BR",
+              "link": ""
+            },
+            {
+              "text": "CPA/PRE-TRANSFER - @3:07 Cust said \"Yes, what was the name of the company?\",  agent too soon in pressing 1(Yes) then go back to tcpa and pressed  5(What company)  +  3(SR - Transfer)  instead of  5(What company)  +  32(Quick Repeat) --(IR - Did not play 32 (Quick Repeat)  ;  @3:47 Slight delay in applying the silent rule - BR",
+              "link": ""
+            },
+            {
+              "text": "NTRODUCTION - @00:24 After B(Busy), cust said \"Yeah.\",  agent pressed  1(Good)  instead of  7(What'sabout) - BR",
+              "link": ""
+            },
+            {
+              "text": "INTRODUCTION - @00:18 Slight delay  ;  @00:22 Agent pressed B(Busy) then @00:39 after K(Is that ok), cust said \"Yes.\",  agent pressed  1(Good)  instead of  7(What'sabout)  ;  PITCH - @1:20 Slight delay - BR\nSURVE - MAIN REASON - @2:17 Failed to apply the silent rule - BR",
+              "link": ""
+            },
+            {
+              "text": "PITCH - @00:26 Cust said \"What company is that?\",  agent slight delay in pressing  31(LR - Pitch)  instead 2nd rnd of  F(From)  +  31(LR - Pitch)  ;  PITCH - @1:10 After >(How get #), cust said \"Oh me, I'm looking for my apartment with 3 units. The first floor, the shower tub, the side, on top of the ceiling, there was some, sound was dripping from the top from the second floor. I don't know if they're dripping from the ceiling that's why I put on an entry,  and the request for coding. In fact, looking for some, the best term....\",  agent pressed  41(Imm no) then cust interrupted & said \"The 2nd floor bathroom, the floor, that there was cement floor before they were cracking, and then during the kind of sea a couple of years ago it didn't do a good job....\",  agent pressed  2nd rnd of  >(How get #)  instead of  88(End call)  ;  @2:07 Slight talking over - BR",
+              "link": ""
+            },
+            {
+              "text": "PITCH - @00:47 Some delay - BR\nTCPA - @3:54 Slight delay - BR",
+              "link": ""
+            }
+          ],
           "audits": []
         },
         "week3": {
