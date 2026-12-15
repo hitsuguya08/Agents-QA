@@ -178,12 +178,7 @@
         },
         "week3": {
           "score": 0,
-          "qa": [
-            {
-              "text": "test",
-              "link": ""
-            }
-          ],
+          "qa": [],
           "audits": []
         },
         "week4": {
